@@ -81,9 +81,9 @@ supabase/migrations/001_initial_schema.sql
 3. Optionally set your preferred model (defaults to Claude 3.5 Sonnet)
 
 **Popular models you can use:**
-- `anthropic/claude-3.5-sonnet` (default) - Best overall quality
-- `openai/gpt-4o` - OpenAI's latest
-- `google/gemini-pro-1.5` - Google's Gemini
+- `anthropic/claude-4.5-sonnet` (default) - Best overall quality
+- `openai/gpt-5` - OpenAI's latest
+- `google/gemini-pro-3.0` - Google's Gemini
 - `meta-llama/llama-3.1-70b-instruct` - Open source
 
 See all available models at [openrouter.ai/models](https://openrouter.ai/models)
